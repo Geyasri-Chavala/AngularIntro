@@ -11,4 +11,15 @@ import { Component } from "@angular/core";
 )
 export class CompAComponent{
 
+    // string interpolation
+    subjectName:string = "Angular Basics"
+    title:string      = " My first Angular Topic"
+
+    getMyName():string{
+        return "Geya";
+    }
+    getMyfullName():string{
+        return "Geya Sri Chavala from India"
+    }
 }
+
