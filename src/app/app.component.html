@@ -1,6 +1,25 @@
-<!-- <h1>Welcome to Angular</h1>
-<p>My first Angular Project</p>
-<input type="text"> -->
+<!-- string interpolation techinque -->
 
-<Comp-A></Comp-A>
+<p>{{subjectName}}  :  {{title}}</p>
 
+<p>{{getMyName()}}</p>
+
+<p>{{getMyDetails()}}</p>
+
+
+
+<!-- Property data binding -->
+
+<input type ="text" value="Admin"/><br>
+
+<input type="text" [value]="customerRole" /><br>
+
+Male : <input [type]="inputtype" /><br>
+
+Female : <input [type]="inputtype" /><br>
+
+
+<!--Button click , mouse over , mouse leave , key press-->
+
+<button (click)="evtClick();evt2Clikc()">Click</button>
+<p (mouseover)="evtMouseOver()">{{subjectName}} and {{title}}</p>
