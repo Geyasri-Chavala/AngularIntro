@@ -1,0 +1,22 @@
+
+<div  class="container">
+    <h2>Two-way Data Binding Example</h2><br>
+
+    <!-- Input bound to username -->
+     <input [(ngModel)]="userName" placeholder="Enter your name" /><br>
+
+     <p>You typed: <strong>{{ userName }}</strong></p><br>
+</div>
+
+<h1>{{MyName}}<h1><br>
+<h1>{{MyAge}}</h1><br>
+<h1>{{MyGender}}</h1><br>
+<h1>{{MyDetails()}}</h1><br>
+
+
+<select [value]="RoleId">
+        <option value="1">I am working on Angular</option><br>
+        <option value="2">I am  working on JavaScript</option><br>
+ </select>  
+ <!-- using ngModel above  we get the same output --> 
+
