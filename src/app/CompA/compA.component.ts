@@ -10,7 +10,8 @@ import { Component } from "@angular/core";
 }
 )
 export class CompAComponent{
- MyRoutine: number = 0;
+     MyRoutine: number = 0;
+ 
 
 //------NgClass------//
 colorType ="blue";
@@ -32,6 +33,7 @@ evtClickMe(element:any){
 
 
     //----ngSwitch--------------//
+
     this.MyRoutine = 1;
 
 
