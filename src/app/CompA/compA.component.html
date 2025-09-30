@@ -1,0 +1,83 @@
+/* ------------- 1. ngClass ---------- */
+
+ <div class ="redparagraph" >
+    This is another Div</div>
+
+
+ <div [ngClass] ="colorType == 'blue'?'redparagraph':''" >
+    This is another Div</div>
+       
+
+
+
+ <div [ngClass] ="studentMarks == 'Good'?'GoodMarks':'LessMarks'">
+    This is another Div</div>
+
+  
+    <!-- ---------- ngIf-------------- -->
+
+    <div *ngIf="RoleID ==42;else template">
+        Secret Key : GGGggEEeeYYyyAAaa 
+    </div>
+     <!-- Note:- If the given RollID is not 42 then the Secret Key will not appear...
+      Only for RollID 42 this Secret key will Appear here in this code....-->
+
+      <!-- ---------ngTemplate----------- -->
+
+     <ng-template #template>
+        <div>
+       {{RoleID}} : Your are not the admin Please Recheck your ID
+     </div>
+    </ng-template>
+    <!-- Note:- Only comes when called by Div -->
+
+
+
+      <div *ngIf="MyName == 'Geya'">
+       My full name is Geya Sri Chavala I am From INDIA....
+    </div>
+    <!-- Note:- If My name given is Geya then only it will display
+   ..... My full name is Geya Sri Chavala I am From INDIA.... 
+   .....If anyother name is given it wont disaplay anything....
+ -->
+
+
+
+ <!-- -----------Localref---------------->
+  <!-- -----------Localref is defined by # symbol ---------------->
+
+<p #myWord>Hello Angular Code</p>
+  <button (click)="evtClickMe(myWord)">Click Me</button>
+  <!-- Note:-We can also pass multiple parameters here.. -->
+
+
+
+  <!-- ---------ngFor------------>
+<h3>Option 1</h3>
+  <ul>
+    <li>Geya</li>
+    <li>Sri</li>
+    <li>Chavala</li>
+ </ul>
+ <!--Here li has repeated the Data.. -->
+
+
+ <!-- ---------ngSwitch------------- -->
+
+ <div [ngSwitch]="MyRoutine">
+
+ <p *ngSwitchcase="1">
+    I am  Eating
+ </p>
+
+ <p *ngSwitchcase="2">
+    Later  I am Drinking
+ </p>
+
+ <p *ngSwitchcase="3">
+    After I am Sleeping
+ </p>
+
+ <p *ngSwitchDefault="">Unable to find anything. </p>
+
+ </div>
