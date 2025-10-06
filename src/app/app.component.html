@@ -1,25 +1,10 @@
-<!-- string interpolation techinque -->
+ <!-- ------------ content child-------- -->
 
-<p>{{subjectName}}  :  {{title}}</p>
+<app-comp-c>
+    <input type="text" placeholder="FirstName" #FirstName>
+    <input type="text" placeholder="LastName" #LastName>
+    <input type="text" placeholder="jobTitle" #jobTitle GeyaJob>
+    
+    
+</app-comp-c>
 
-<p>{{getMyName()}}</p>
-
-<p>{{getMyDetails()}}</p>
-
-
-
-<!-- Property data binding -->
-
-<input type ="text" value="Admin"/><br>
-
-<input type="text" [value]="customerRole" /><br>
-
-Male : <input [type]="inputtype" /><br>
-
-Female : <input [type]="inputtype" /><br>
-
-
-<!--Button click , mouse over , mouse leave , key press-->
-
-<button (click)="evtClick();evt2Clikc()">Click</button>
-<p (mouseover)="evtMouseOver()">{{subjectName}} and {{title}}</p>

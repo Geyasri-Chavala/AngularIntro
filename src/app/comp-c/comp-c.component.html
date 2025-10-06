@@ -1,0 +1,65 @@
+
+
+<!-- ----------view child---------- -->
+
+<p #paragraph>Hello I am geya! Welcome to Angular</p>
+
+<span #spanName>Hello I am geya! Welcome to Angular..!!</span>
+
+<input type="text" #firstName/>
+
+
+<button (click)="btnClick()">Click</button>
+<br>
+<br>
+<br>
+
+<!-- ------------ content child------------- -->
+ <!-- declared in app.comp.html -->
+
+ <ng-content select="[GeyaJob]">
+ </ng-content> 
+ <!-- to want a particular element we can use select keyword -->
+
+
+ <!-- ----------NgContainer------------- -->
+ <hr>
+ <h1>Div</h1>
+ <div style="border: 3px solid green;margin: 5px;" 
+      *ngFor="let x of [12,12,15]">
+    <p>{{x}}</p>
+ </div>
+
+
+<h1>ng-container</h1>
+<ng-container
+      *ngFor="let x of [12,12,15]">
+      <p>{{x}}</p>
+ </ng-container>
+
+
+<hr>
+<h1>Dynamic Templates</h1>
+ <ng-template Let-fn="firstname"
+              Let-ln="lastname"
+              Let-hn="location"
+              #testTemplate>
+    <form> 
+       <!-- <input [value]="fn" type="text" placeholder="firstname">
+        <br>
+        <input [value]="ln" type="text" placeholder="lastname">
+        <br>
+        <input [value]="hn" type="text" placeholder="location">
+        <br> -->
+    </form>
+    <p>My name is Geya Sri Chavala</p>
+ </ng-template>
+
+
+
+<ng-container #containerRef>
+
+</ng-container>
+ <button (click)="btnClickme()">
+    Click me For Generate the form
+ </button>
